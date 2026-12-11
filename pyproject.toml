@@ -1,0 +1,19 @@
+[project]
+name = "penguins-etl"
+version = "1.0.0"
+description = "Containerized ETL pipeline: average penguin body mass by species and island"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=2.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-p no:cacheprovider"

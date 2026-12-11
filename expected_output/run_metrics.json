@@ -1,0 +1,15 @@
+{
+  "input_file": "data/penguins.csv",
+  "records_read": 344,
+  "duplicates_removed": 0,
+  "records_rejected": 2,
+  "records_written": 342,
+  "summary_rows_written": 5,
+  "elapsed_seconds": 0.0139,
+  "output_files": [
+    "penguins_clean.csv",
+    "penguins_rejected.csv",
+    "mass_by_species_island.csv",
+    "run_metrics.json"
+  ]
+}
